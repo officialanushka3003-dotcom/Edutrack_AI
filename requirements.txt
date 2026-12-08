@@ -4,5 +4,6 @@ pandas
 numpy
 joblib
 matplotlib
+plotly
 seaborn
 openai
